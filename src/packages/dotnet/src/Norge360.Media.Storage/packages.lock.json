@@ -4,11 +4,11 @@
     "net10.0": {
       "AWSSDK.S3": {
         "type": "Direct",
-        "requested": "[4.0.12, )",
-        "resolved": "4.0.12",
-        "contentHash": "VTeI/17aaa721c0h18aA2KKcyKRnmgj9cqzUqpsVAsTP/BFE9oeQqqRlnDknErpes7xrr8CPOK7RJY5O5o3RIA==",
+        "requested": "[4.0.101.7, )",
+        "resolved": "4.0.101.7",
+        "contentHash": "AwS/C0HYSQRpMnv/FBvz0K4bpL++ENEm2mnzGlT32RBBdGdjrzV1oDQk4R/MurTepQjtDgtG1vwG2CaD+t7JPA==",
         "dependencies": {
-          "AWSSDK.Core": "[4.0.3.2, 5.0.0)"
+          "AWSSDK.Core": "[4.0.100.9, 5.0.0)"
         }
       },
       "Microsoft.CodeAnalysis.NetAnalyzers": {
@@ -25,9 +25,9 @@
       },
       "AWSSDK.Core": {
         "type": "CentralTransitive",
-        "requested": "[4.0.7.5, )",
-        "resolved": "4.0.7.5",
-        "contentHash": "kOx1nlnJic0Ao+tpCia/DxmttQCPuKLWbfuJuXSJnG03yur0TRfPDCvkrroZ/4yuy0fLomPf46vDYnpkk01J9w=="
+        "requested": "[4.0.100.9, )",
+        "resolved": "4.0.100.9",
+        "contentHash": "OPYy41jZjXwxxcYRotaq24HDrwUnVtBB/mvg1IwB9D1ICXAtHqMa1sp2hpmlVJCZwjlcrPcTCJIejInvV1vp5g=="
       },
       "SixLabors.ImageSharp": {
         "type": "CentralTransitive",
