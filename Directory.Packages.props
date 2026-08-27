@@ -6,10 +6,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="AWSSDK.Core" Version="4.0.7.5" />
-    <PackageVersion Include="AWSSDK.SimpleSystemsManagement" Version="4.0.8" />
-    <PackageVersion Include="AWSSDK.S3" Version="4.0.12" />
-    <PackageVersion Include="AWSSDK.SimpleEmailV2" Version="4.0.12.10" />
+    <PackageVersion Include="AWSSDK.Core" Version="4.0.102.1" />
+    <PackageVersion Include="AWSSDK.SimpleSystemsManagement" Version="4.0.103.6" />
+    <PackageVersion Include="AWSSDK.S3" Version="4.0.102.4" />
+    <PackageVersion Include="AWSSDK.SimpleEmailV2" Version="4.0.103.1" />
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
     <PackageVersion Include="FluentAssertions" Version="6.12.2" />
     <PackageVersion Include="FluentValidation" Version="12.1.1" />
