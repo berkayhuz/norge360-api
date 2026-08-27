@@ -4,11 +4,11 @@
     "net10.0": {
       "AWSSDK.SimpleEmailV2": {
         "type": "Direct",
-        "requested": "[4.0.12.10, )",
-        "resolved": "4.0.12.10",
-        "contentHash": "tWvvbIAYl9dcZsmDyUDtDxdx/b2LmRRU1kU7THjyGjgouOE8XfBBLI4Xdp0zamijzhK7o6dSI+uTO+VJ2VHFeQ==",
+        "requested": "[4.0.103.1, )",
+        "resolved": "4.0.103.1",
+        "contentHash": "/70T+PALE7L09jY/7Mu4DkOcQEC+Neu2y3MfdglgH8/eqlJ0DNk3Hne5xl6Pl3YJHDLLP4M6YiePNqpVJJ+rEQ==",
         "dependencies": {
-          "AWSSDK.Core": "[4.0.3.29, 5.0.0)"
+          "AWSSDK.Core": "[4.0.102.1, 5.0.0)"
         }
       },
       "MailKit": {
@@ -348,9 +348,9 @@
       },
       "AWSSDK.Core": {
         "type": "CentralTransitive",
-        "requested": "[4.0.7.5, )",
-        "resolved": "4.0.7.5",
-        "contentHash": "kOx1nlnJic0Ao+tpCia/DxmttQCPuKLWbfuJuXSJnG03yur0TRfPDCvkrroZ/4yuy0fLomPf46vDYnpkk01J9w=="
+        "requested": "[4.0.102.1, )",
+        "resolved": "4.0.102.1",
+        "contentHash": "vsf+/o+S/euH/wG7bO1cha+OWaHvjgvpDeGFO6l3Vcdio9GlSfXkZDD2BogMuAJ+/jDyqqSgqmYVolPKV9ie/A=="
       },
       "Microsoft.EntityFrameworkCore": {
         "type": "CentralTransitive",
